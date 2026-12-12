@@ -42,6 +42,7 @@ const Navbar = ({ scrolled }) => {
           height="52"
         />
       </Link>
+      <h2 className='font-bold text-red-700'>We are unavailable right now</h2>
       <ul className='hidden sm:flex gap-5 text-sm text-gray-700'>
         <NavLink to='/' className="flex flex-col items-center gap-1">
           <p>HOME</p>
