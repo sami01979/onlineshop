@@ -13,10 +13,10 @@ const Contact = () => {
         <div className='flex flex-col justify-center items-start gap-6'>
 
           <p className='text-xl font-semibold text-gray-600'>Our Store</p>
-          <p className='text-xl font-semibold text-gray-600'>Selim Departmental Store</p>
+         {/* <p className='text-xl font-semibold text-gray-600'>Selim Departmental Store</p>
           <p className='text-gray-500'>15th Shop <br /> Alam Market, Bahaddarhat Kacha Bazar</p>
 
-          {/* Location */}
+           Location 
 <a href='https://maps.google.com/?q=22.369698,91.842095'
   target='_blank'
   rel='noreferrer'
@@ -28,7 +28,7 @@ const Contact = () => {
   View on Google Maps
 </a>
 
-          {/* Phone */}
+          
           <a href='tel:01890421948'
             className='flex items-center gap-2 text-gray-500 hover:text-black transition-colors'>
             <svg xmlns="http://www.w3.org/2000/svg" className='w-5 h-5' fill='none' viewBox='0 0 24 24' stroke='currentColor'>
@@ -37,7 +37,7 @@ const Contact = () => {
             01979813213
           </a>
 
-          {/* WhatsApp */}
+          
           <a href='https://wa.me/01979813213'
             target='_blank'
             rel='noreferrer'
@@ -48,7 +48,7 @@ const Contact = () => {
             Chat on WhatsApp
           </a>
 
-          {/* Email */}
+          
           <a href='mailto:anaibo@oficial.com'
             className='flex items-center gap-2 text-blue-500 hover:text-blue-700 transition-colors'>
             <svg xmlns="http://www.w3.org/2000/svg" className='w-5 h-5' fill='none' viewBox='0 0 24 24' stroke='currentColor'>
@@ -56,7 +56,7 @@ const Contact = () => {
             </svg>
             anaibo@oficial.com
           </a>
-
+         */}
         </div>
       </div>
     </div>
